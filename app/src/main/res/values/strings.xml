@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Audio Paadam</string>
+    <string name="app_subtitle">10th Samacheer Kalvi (2026–2027)</string>
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_studio">ஸ்டுடியோ</string>
+    <string name="nav_quiz">தேர்வு</string>
+    <string name="nav_creator">உரிமையாளர்</string>
+    <string name="error_record_permission">குரல் பதிவு செய்ய ஒலிவாங்கி அனுமதி தேவை.</string>
+</resources>

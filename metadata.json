@@ -1,0 +1,6 @@
+{
+  "name": "Audio Paadam",
+  "description": "10th Standard Samacheer Kalvi Tamil Medium (2026-2027) offline audio lessons, formulas, voice recorder, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
